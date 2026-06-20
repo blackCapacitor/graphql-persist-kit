@@ -1,0 +1,42 @@
+{
+  "name": "graphql-persist-kit",
+  "version": "0.1.0",
+  "description": "A GraphQL persistence toolkit that combines multiple queries into one and stores results in IndexedDB, localStorage, or sessionStorage with pluggable adapters.",
+  "keywords": [
+    "react",
+    "graphql",
+    "persist",
+    "storage",
+    "indexeddb",
+    "localstorage",
+    "sessionstorage",
+    "adapter"
+  ],
+  "homepage": "https://github.com/blackCapacitor/graphql-persist-kit#readme",
+  "bugs": {
+    "url": "https://github.com/blackCapacitor/graphql-persist-kit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blackCapacitor/graphql-persist-kit.git"
+  },
+  "license": "MIT",
+  "author": "Dhananjay <dhananjaykashyap@outlook.com>",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "graphql": "^16.14.2",
+    "graphql-combine-query": "^1.2.4"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",          // safer baseline for React apps
+    "module": "nodenext",        // modern ESM support
+    "declaration": true,         // generate .d.ts files
+    "outDir": "./dist",          // compiled output
+    "rootDir": "./src",          // source folder
+    "strict": true               // enable strict type checking
+  },
+  "include": ["src"]
+}
